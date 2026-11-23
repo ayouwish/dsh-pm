@@ -1,0 +1,32 @@
+# dsh-pm bundle patch: mounts the plugin into the host composition of any
+# dsh profile that lists this package in `dsh.profile.bundles`.
+#
+# Desktop install: use the in-app plugin manager (the desktop profile is
+# app-managed; `dsh plugin` refuses it). Non-desktop profiles:
+#   dsh plugin --profile web add /path/to/dsh-pm
+#
+# Configure in ~/.dsh/profiles/desktop/cordis.patch.yml (after bundle layers).
+# Remote pm server (recommended, cross-machine):
+#   - id: pm
+#     name: dsh-pm
+#     config:
+#       server: https://pm.example.com
+#       tokenEnv: PM_TOKEN
+# Local mode (offline / single machine):
+#   - id: pm
+#     name: dsh-pm
+#     config:
+#       roadmap: /path/to/my-roadmap
+#       pm: /path/to/pm/pm.py
+#       python: python3
+#
+# The host half registers:
+#   - agent tools: pm_projects / pm_queue / pm_next / pm_task / pm_report /
+#     pm_dispatch / pm_bind / pm_sync / pm_build / pm_list
+#   - web routes:  GET /plugins/pm/health; remote mode redirects
+#                  /plugins/pm/ to the pm server dashboard, local mode serves it
+#   - a system-prompt section describing the tool protocol
+- insert:
+    - id: pm
+      name: dsh-pm
+
