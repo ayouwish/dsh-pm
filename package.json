@@ -1,6 +1,6 @@
 {
   "name": "dsh-pm",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "DeepSeek Harness plugin: pm roadmap/task board — projects, dispatch queue, claim/report tools and an in-app board page.",
   "keywords": [
     "dsh",

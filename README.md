@@ -119,7 +119,7 @@ pm.py --roadmap /srv/my-roadmap serve --host 0.0.0.0 --port 8787 --token <secret
 | `pm_task` | 领指定任务（`F-1:ios` 或 `english-coach/F-1:ios`），返回任务简报 |
 | `pm_report` | 上报状态 / revision / 备注（自动带会话 id） |
 | `pm_dispatch` | 派工进队列 |
-| `pm_bind` | 把当前会话绑定到项目（服务端保存） |
+| `pm_bind` | 把当前会话绑定到项目/泳道（服务端保存） |
 | `pm_sync` | pull → build → commit → push |
 | `pm_build` | 重新生成面板 |
 | `pm_list` | 终端矩阵（需求 × 泳道 × revision） |
