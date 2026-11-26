@@ -8,7 +8,7 @@
 | 形式 | 适合 |
 |---|---|
 | 本地目录 | 开发、内网分发 |
-| `dsh-pm-0.1.4.tgz` | 拷贝到 WSL / 另一台机器，不依赖 git |
+| `dsh-pm-0.1.5.tgz` | 拷贝到 WSL / 另一台机器，不依赖 git |
 | npm 包名 | 发布后所有机器一条命令 |
 | Git 地址 | GitHub 仓库 / release |
 
@@ -28,7 +28,7 @@ lib/client.js       # Client：插件页配置表单
 1. 打开 DSH → **插件** → **添加插件** → **安装第三方插件**；
 2. 填：
    - 本地目录：`F:/code/dsh-workspace/dsh-pm`
-   - 或 tgz：`F:/code/dsh-workspace/dsh-pm/dist/dsh-pm-0.1.4.tgz`
+   - 或 tgz：`F:/code/dsh-workspace/dsh-pm/dist/dsh-pm-0.1.5.tgz`
    - 或 Git 地址 / npm 包名；
 3. 安装 → 启用 → **重启一次 DSH**（加载 client 半侧）；
 4. 插件 → `dsh-pm` → **配置**：
@@ -60,7 +60,7 @@ cp -r /mnt/f/code/dsh-workspace/dsh-pm ~/dsh-pm
 或者用 tgz：
 
 ```bash
-cp /mnt/f/code/dsh-workspace/dsh-pm/dist/dsh-pm-0.1.4.tgz ~/
+cp /mnt/f/code/dsh-workspace/dsh-pm/dist/dsh-pm-0.1.5.tgz ~/
 ```
 
 ### B2. 安装到 web profile
@@ -70,7 +70,7 @@ cp /mnt/f/code/dsh-workspace/dsh-pm/dist/dsh-pm-0.1.4.tgz ~/
 dsh plugin --profile web add ~/dsh-pm
 
 # 或 tgz
-dsh plugin --profile web add ~/dsh-pm-0.1.4.tgz
+dsh plugin --profile web add ~/dsh-pm-0.1.5.tgz
 ```
 
 `web` profile 第一次使用会自动初始化。安装后启动：
