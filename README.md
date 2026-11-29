@@ -123,6 +123,10 @@ pm.py --roadmap /srv/my-roadmap serve --host 0.0.0.0 --port 8787 --token <secret
 | `pm_asset_upload` | 上传本地文件到 Asset Store |
 | `pm_asset_list` | 列出资产（可按 feature） |
 | `pm_asset_url` | 获取资产 URL |
+| `pm_ask` | 对任务发起反馈（可阻塞） |
+| `pm_feedback_list` | 查看反馈收件箱 |
+| `pm_reply` | 回复反馈 |
+| `pm_close` | 关闭反馈 |
 | `pm_sync` | pull → build → commit → push |
 | `pm_build` | 重新生成面板 |
 | `pm_list` | 终端矩阵（需求 × 泳道 × revision） |

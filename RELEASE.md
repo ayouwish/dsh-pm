@@ -2,8 +2,8 @@
 
 ## 当前发布件
 
-- 版本：`0.1.6`
-- 包：`dist/dsh-pm-0.1.6.tgz`
+- 版本：`0.1.7`
+- 包：`dist/dsh-pm-0.1.7.tgz`
 - 内容：Host 工具 + Client 配置页 + `cordis.patch.yml`
 
 ## GitHub 发布（推荐先做）
@@ -17,7 +17,7 @@ git push -u origin main
 git push --tags
 ```
 
-到 GitHub Releases 新建 `v0.1.6`，把 `dist/dsh-pm-0.1.6.tgz` 作为附件上传。
+到 GitHub Releases 新建 `v0.1.7`，把 `dist/dsh-pm-0.1.7.tgz` 作为附件上传。
 插件安装时可以直接填：
 
 - Git 地址：`git@github.com:ayouwish/dsh-pm.git`
@@ -47,7 +47,7 @@ npm publish --access public
 ## 验证
 
 ```bash
-tar -tzf dist/dsh-pm-0.1.6.tgz
+tar -tzf dist/dsh-pm-0.1.7.tgz
 node --check lib/index.js
 node --check lib/client.js
 ```
