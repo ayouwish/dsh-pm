@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "迭代看板",
+    "description": "把 pm 的 roadmap 与任务看板接进 DeepSeek Harness：提供 pm_* 一组 agent 工具（项目、队列、领取、指定任务、上报、派工、绑定、同步、构建、列表）、/plugins/pm/ 站内看板与每个项目的看板页，以及插件页里的连接配置。读写仍由 pm.py 或配置的 pm 服务器完成，所以派工、领取和上报会修改 roadmap 仓库。支持远程 pm 服务，也支持本地 roadmap 仓库。"
+  }
+}

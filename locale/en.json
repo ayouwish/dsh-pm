@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Iteration board",
+    "description": "Brings the pm roadmap and task board into DeepSeek Harness: pm_* agent tools (projects, queue, next, task, report, dispatch, bind, sync, build, list), an in-app board at /plugins/pm/ with one page per project, and a connection form in the Plugins page. Reads and writes still go through pm.py or the configured pm server, so dispatch, claim, and report change the roadmap repository. Works remotely against a pm server, or locally against a roadmap checkout."
+  }
+}
